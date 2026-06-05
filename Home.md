@@ -1,1 +1,1 @@
-Welcome to the gdrive_sync wiki!
+Welcome to the `gdrive_sync` wiki!
